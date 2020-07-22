@@ -1,6 +1,6 @@
 # ProjBobcat 中文文档
 
-# [English](https://github.com/Corona-Studio/ProjBobcat/)
+# [English](./en)
 
 ## 查看我们在MCBBS的教程贴
 [MCBBS教程](https://www.mcbbs.net/thread-956299-1-1.html)
