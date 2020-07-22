@@ -1,6 +1,6 @@
 # ProjBobcat
 
-# [简体中文](https://github.com/Corona-Studio/ProjBobcat/blob/master/README_zh_cn.md)
+# [简体中文](./ch)
 
 ![bobcatlong.png](https://i.loli.net/2020/02/07/Hx18lYLKR43WAb2.png)
 ![CodeFactor Grade](https://img.shields.io/codefactor/grade/github/corona-studio/projbobcat?logo=codefactor&style=for-the-badge)
